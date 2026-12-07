@@ -39,8 +39,12 @@
 </section>
 <section class="section" style="padding-top:20px">
   <div class="container contact-grid">
-    <form class="form glass reveal" data-demo="contact" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
-      <input type="hidden" name="form-name" value="contact"><p class="offscreen" aria-hidden="true"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+    <form class="form glass reveal" name="contact" action="https://formsubmit.co/folixaudio@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Folix Audio contact form">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://folixaudio.com/contact.html?sent=1">
+      <p class="offscreen" aria-hidden="true"><label>Leave empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
       <div class="row">
         <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name" required></div>
         <div class="field"><label for="c-email">Email</label><input id="c-email" type="email" name="email" autocomplete="email" required></div>
@@ -50,9 +54,15 @@
       <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="message" required></textarea></div>
       <label class="check"><input type="checkbox" name="newsletter"> Also send me studio news and updates</label>
       <div><button class="btn" type="submit">Send message</button></div>
-      <p class="form-status" role="status" aria-live="polite"></p>
+      <p class="form-status" id="contact-sent" role="status" aria-live="polite"></p>
       <p class="form-note" style="margin:0">We reply within 1-2 business days.</p>
     </form>
+    <script>
+    if (new URLSearchParams(location.search).get("sent") === "1") {
+      var el = document.getElementById("contact-sent");
+      if (el) el.textContent = "Thanks, your message was sent.";
+    }
+    </script>
     <aside class="info glass reveal">
       <div><h3>Email</h3><p><a href="mailto:folixaudio@gmail.com">folixaudio@gmail.com</a></p></div>
       <div><h3>Support</h3><p>See the <a href="faq.html">FAQ</a> and <a href="install.html">installation guide</a>. Email <a href="mailto:folixaudio@gmail.com">folixaudio@gmail.com</a>; we reply within 1-2 business days. Purchases have a <a href="eula.html#refunds">14-day refund</a>.</p></div>
