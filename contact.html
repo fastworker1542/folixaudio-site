@@ -39,12 +39,12 @@
 </section>
 <section class="section" style="padding-top:20px">
   <div class="container contact-grid">
-    <form class="form glass reveal" name="contact" action="https://formsubmit.co/folixaudio@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="Folix Audio contact form">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://folixaudio.com/contact.html?sent=1">
-      <p class="offscreen" aria-hidden="true"><label>Leave empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
+    <form class="form glass reveal" name="contact" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="b7d8949e-c9fb-4603-897a-57152d2d94a5">
+      <input type="hidden" name="subject" value="Folix Audio contact form">
+      <input type="hidden" name="from_name" value="folixaudio.com">
+      <input type="hidden" name="redirect" value="https://folixaudio.com/contact.html?sent=1">
+      <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
       <div class="row">
         <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name" required></div>
         <div class="field"><label for="c-email">Email</label><input id="c-email" type="email" name="email" autocomplete="email" required></div>
