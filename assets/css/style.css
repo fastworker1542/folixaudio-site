@@ -399,3 +399,27 @@ section{position:relative}
   .newsletter-form{flex-direction:column}
   .newsletter-submit{width:100%}
 }
+
+/* Vertical product ad: click-to-play, no glow. Site already uses 16px video corners. */
+.ad-video-section{padding-top:28px;padding-bottom:8px}
+.ad-video{margin:0 auto;max-width:340px;width:100%}
+.ad-video video{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:9/16;
+  background:#111;
+  border:1px solid #6a6a6a;
+  border-radius:16px;
+  box-shadow:none;
+}
+.ad-video figcaption{
+  margin-top:10px;
+  text-align:center;
+  font-size:.85rem;
+  line-height:1.4;
+  color:#9a9a9a;
+}
+@media (max-width:640px){
+  .ad-video{max-width:min(340px,100%)}
+}
