@@ -102,8 +102,31 @@
   const pre = { synths: 'synth', effects: 'effect' }[h];
   if (pre) { const b = document.querySelector(`.filter[data-filter="${pre}"]`); b && b.click(); }
 
-  /* forms — front-end only (no backend yet) */
+  /* forms — contact still uses the demo POST; newsletter posts to its action once Kit is wired */
   const emailOk = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  const formStatus = form => form.querySelector('.form-status') || form.parentElement.querySelector('.form-status');
+
+  document.querySelectorAll('form.newsletter-form').forEach(form => {
+    form.addEventListener('submit', e => {
+      const status = formStatus(form);
+      const email = form.querySelector('input[type="email"]');
+      if (email && !emailOk(email.value.trim())) {
+        e.preventDefault();
+        if (status) { status.textContent = 'Please enter a valid email address.'; status.classList.add('err'); }
+        email.focus();
+        return;
+      }
+      const action = form.getAttribute('action') || '';
+      if (!action || action.indexOf('__NEWSLETTER_ACTION__') !== -1) {
+        e.preventDefault();
+        if (status) {
+          status.classList.remove('err');
+          status.textContent = 'This form is not connected yet.';
+        }
+      }
+    });
+  });
+
   document.querySelectorAll('form[data-demo]').forEach(form => {
     const status = form.querySelector('.form-status') || form.parentElement.querySelector('.form-status');
     form.addEventListener('submit', e => {

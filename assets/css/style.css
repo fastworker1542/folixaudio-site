@@ -303,3 +303,99 @@ section{position:relative}
 .card-art.card-shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .card-art.card-shot::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),inset 0 -40px 50px -30px rgba(5,4,13,.65)}
 .card:hover .card-art.card-shot img{transform:scale(1.04)}
+
+
+/* ---------- newsletter box (scoped; flat, no site gradients) ---------- */
+/* Used when NEWSLETTER_ENABLED is True in tools/build.py. Harmless while hidden. */
+.newsletter{
+  background:#121212;
+  border-top:1px solid #3a3a3a;
+  padding:72px 0;
+  text-align:center;
+}
+.newsletter .container{max-width:560px}
+.newsletter-label{
+  margin:0;
+  font:600 .74rem/1 var(--font-body);
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:#9a9a9a;
+}
+.newsletter h2{
+  margin:14px 0 0;
+  color:#f0f0f0;
+}
+.newsletter-form{
+  display:flex;
+  gap:8px;
+  margin:28px 0 0;
+  padding:0;
+  background:none;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+}
+.newsletter-form input[type="email"]{
+  flex:1;
+  min-width:0;
+  background:#121212;
+  color:#f0f0f0;
+  border:1px solid #5a5a5a;
+  border-radius:3px;
+  padding:12px 14px;
+  font:inherit;
+  outline:none;
+  box-shadow:none;
+}
+.newsletter-form input[type="email"]::placeholder{color:#8a8a8a}
+.newsletter-form input[type="email"]:focus,
+.newsletter-form input[type="email"]:focus-visible{
+  border-color:#8a8a8a;
+  outline:none;
+  box-shadow:none;
+}
+.newsletter-submit{
+  appearance:none;
+  -webkit-appearance:none;
+  background:#e6e6e6;
+  color:#161616;
+  border:0;
+  border-radius:3px;
+  padding:12px 20px;
+  font:600 .95rem/1 var(--font-body);
+  cursor:pointer;
+  box-shadow:none;
+  transform:none;
+  letter-spacing:0;
+  text-decoration:none;
+}
+.newsletter-submit:hover,
+.newsletter-submit:focus,
+.newsletter-submit:active,
+.newsletter-submit:focus-visible{
+  background:#e6e6e6;
+  color:#161616;
+  box-shadow:none;
+  transform:none;
+  filter:none;
+  outline:1px solid #8a8a8a;
+  outline-offset:2px;
+}
+.newsletter .form-note,
+.newsletter .form-note a{
+  color:#8a8a8a;
+  margin-top:14px;
+}
+.newsletter .form-status{
+  color:#c8c8c8;
+  min-height:1.4em;
+  margin-top:12px;
+  font-size:.92rem;
+}
+.newsletter .form-status.err{color:#a33}
+.newsletter :focus-visible{outline-color:#8a8a8a}
+@media (max-width:640px){
+  .newsletter{padding:56px 0}
+  .newsletter-form{flex-direction:column}
+  .newsletter-submit{width:100%}
+}
