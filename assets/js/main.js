@@ -108,22 +108,42 @@
 
   document.querySelectorAll('form.newsletter-form').forEach(form => {
     form.addEventListener('submit', e => {
-      const status = formStatus(form);
+      const statusEl = formStatus(form);
       const email = form.querySelector('input[type="email"]');
       if (email && !emailOk(email.value.trim())) {
         e.preventDefault();
-        if (status) { status.textContent = 'Please enter a valid email address.'; status.classList.add('err'); }
+        if (statusEl) { statusEl.textContent = 'Please enter a valid email address.'; statusEl.classList.add('err'); }
         email.focus();
         return;
       }
-      const action = form.getAttribute('action') || '';
-      if (!action || action.indexOf('__NEWSLETTER_ACTION__') !== -1) {
-        e.preventDefault();
-        if (status) {
-          status.classList.remove('err');
-          status.textContent = 'This form is not connected yet.';
+      e.preventDefault();
+      if (statusEl) { statusEl.classList.remove('err'); statusEl.textContent = 'Sending…'; }
+      fetch(form.action, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/x-www-form-urlencoded',
+          'Accept': 'application/json'
+        },
+        body: new URLSearchParams(new FormData(form)).toString()
+      }).then(async r => {
+        const data = await r.json().catch(() => null);
+        if (data && data.status === 'quarantined' && data.url) {
+          window.location = data.url;
+          return;
         }
-      }
+        const failed = !r.ok || (data && (data.status === 'failed' || data.status === 'error'));
+        if (failed) throw new Error('fail');
+        if (statusEl) {
+          statusEl.classList.remove('err');
+          statusEl.textContent = 'Check your email to confirm.';
+        }
+        form.reset();
+      }).catch(() => {
+        if (statusEl) {
+          statusEl.classList.add('err');
+          statusEl.textContent = "Couldn't send right now. Please email folixaudio@gmail.com instead.";
+        }
+      });
     });
   });
 
