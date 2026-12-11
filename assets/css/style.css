@@ -423,3 +423,7 @@ section{position:relative}
 @media (max-width:640px){
   .ad-video{max-width:min(340px,100%)}
 }
+/* 16:9 explainer video (Folix Reference page) */
+.ad-video.ad-video-wide{max-width:1000px}
+.ad-video.ad-video-wide video{aspect-ratio:16/9}
+@media (max-width:720px){.ad-video.ad-video-wide{max-width:100%}}
