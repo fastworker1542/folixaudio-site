@@ -423,7 +423,27 @@ section{position:relative}
 @media (max-width:640px){
   .ad-video{max-width:min(340px,100%)}
 }
-/* 16:9 explainer video (Folix Reference page) */
+
+/* ---- Folix Reference page (flat, no glow) ---- */
+.ref-panel{background:#16140f;border:1px solid #3a3426;border-radius:14px;padding:44px}
+.ref-listen-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start;margin-top:18px}
+.ref-fig img{display:block;width:100%;height:auto;border:1px solid #3a3426;border-radius:10px}
+.ref-fig figcaption{margin-top:8px;font-size:.85rem;color:#9a9a9a;text-align:center}
+.ref-ticks{list-style:none;padding:0;margin:18px 0}
+.ref-ticks li{padding:12px 0 12px 22px;border-top:1px solid #2c2820;position:relative}
+.ref-ticks li::before{content:"";position:absolute;left:0;top:20px;width:8px;height:8px;background:#d9a93f;border-radius:2px}
+.ref-steps{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ref-steps li{background:#16140f;border:1px solid #3a3426;border-radius:12px;padding:26px;display:grid;gap:10px}
+.ref-steps b{color:#d9a93f;font-size:1.15rem}
+.ref-vids{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:20px}
+.ref-vids .ad-video{max-width:300px}
 .ad-video.ad-video-wide{max-width:1000px}
 .ad-video.ad-video-wide video{aspect-ratio:16/9}
-@media (max-width:720px){.ad-video.ad-video-wide{max-width:100%}}
+.ref-faq{border-top:1px solid #3a3426;padding:6px 0}
+.ref-faq:last-of-type{border-bottom:1px solid #3a3426}
+.ref-faq summary{cursor:pointer;padding:14px 0;font-weight:600;list-style:none}
+.ref-faq summary::-webkit-details-marker{display:none}
+.ref-faq summary::after{content:"+";float:right;color:#d9a93f}
+.ref-faq[open] summary::after{content:"\2212"}
+.ref-faq p{margin:0 0 14px}
+@media (max-width:900px){.ref-listen-grid,.ref-steps,.ref-vids{grid-template-columns:1fr}.ref-vids .ad-video{margin:0 auto}.ref-panel{padding:26px 20px}}

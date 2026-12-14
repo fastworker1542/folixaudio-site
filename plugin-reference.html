@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Folix Reference | Folix Audio</title>
-  <meta name="description" content="Folix Reference: master-bus A/B referencing for Windows and Mac. Up to 10 references, click-free A/B, LUFS and true peak, no fake loudness matching.">
+  <title>Folix Reference: A/B Reference Plugin for Mixing and Mastering | Folix Audio</title>
+  <meta name="description" content="Folix Reference is a master-bus A/B reference plugin for Windows and Mac. Stop staring at meters and start listening: instant A/B at true level, 10 reference slots, LUFS and true peak, and a Zen mode that hides every number. $29.99.">
   <meta name="theme-color" content="#05040d">
-  <meta property="og:title" content="Folix Reference | Folix Audio">
-  <meta property="og:description" content="Folix Reference: master-bus A/B referencing for Windows and Mac. Up to 10 references, click-free A/B, LUFS and true peak, no fake loudness matching.">
+  <meta property="og:title" content="Folix Reference: A/B Reference Plugin for Mixing and Mastering | Folix Audio">
+  <meta property="og:description" content="Master-bus A/B referencing for Windows and Mac. Zen mode hides every meter so you judge by ear. $29.99, full version, no demo.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://folixaudio.com/assets/img/reference-og-1200x630.png">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -16,6 +16,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <script defer src="assets/js/main.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Folix Reference","applicationCategory":"MultimediaApplication","operatingSystem":"Windows 10/11, macOS 10.13+","softwareVersion":"1.6.0","publisher":{"@type":"Organization","name":"Folix Audio","url":"https://folixaudio.com"},"offers":{"@type":"Offer","price":"29.99","priceCurrency":"USD"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is there a demo?","acceptedAnswer":{"@type":"Answer","text":"No. Folix Reference is sold as one full version with no demo mute and no licence key. You have 14 days to ask for a refund if it is not for you."}},{"@type":"Question","name":"Does it change the loudness of my reference?","acceptedAnswer":{"@type":"Answer","text":"No. There is no automatic loudness matching anywhere. The reference plays at exactly the level stored in its file, and the only change is the manual REF GAIN trim (default 0 dB). That is the point: you hear how your master really stacks up. Use REF GAIN yourself if you want to compare at equal loudness."}},{"@type":"Question","name":"Does it colour my mix?","acceptedAnswer":{"@type":"Answer","text":"No. In MIX with the Stereo monitor your master passes through bit-for-bit untouched. Processing is 64-bit with zero latency, and there is no dither, limiter, clipper or saturator."}},{"@type":"Question","name":"Where do I put it?","acceptedAnswer":{"@type":"Answer","text":"On your master bus, in the last slot, after your limiter or maximizer. It is a monitoring tool, so remove it (or leave it on MIX) before you render."}},{"@type":"Question","name":"Which file types and sample rates can I load?","acceptedAnswer":{"@type":"Answer","text":"WAV, AIFF, FLAC, MP3 and OGG at any sample rate. Files are converted once, in the background, with a 64-bit sinc resampler, never in real time. A file that already matches your session rate is played sample-exact."}},{"@type":"Question","name":"What is Zen mode?","acceptedAnswer":{"@type":"Answer","text":"One click (or the Z key) hides every meter, spectrum and number behind a still night-sky scene. Nothing moves, nothing flashes. You can still A/B with T. There are 12 scenes (galaxies and constellations). Zen mode is visual only and adds no sound."}},{"@type":"Question","name":"Which DAWs does it work in?","acceptedAnswer":{"@type":"Answer","text":"Any host that loads VST3 on Windows (FL Studio, Ableton Live, Reaper, Studio One, Cubase, Bitwig) and VST3 or AU on Mac (Logic Pro, Ableton Live, FL Studio, Reaper, Bitwig). A standalone app is included for quick listening."}},{"@type":"Question","name":"Is it signed or notarized?","acceptedAnswer":{"@type":"Answer","text":"Not yet. Windows may show a SmartScreen prompt (More info, then Run anyway), and macOS may ask you to confirm the first time (the install notes show the steps). The plugin itself is the same either way."}},{"@type":"Question","name":"What do I download?","acceptedAnswer":{"@type":"Answer","text":"After checkout you get the Windows setup (FolixAudio-Reference-1.6.0-Setup.exe), a Windows zip with the VST3 and standalone, and a universal Mac zip with VST3, AU and the app. One purchase covers both platforms."}},{"@type":"Question","name":"What about refunds and help?","acceptedAnswer":{"@type":"Answer","text":"Purchases can be refunded within 14 days (see the refund policy). Email folixaudio@gmail.com. We reply within 1-2 business days."}}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -30,7 +31,6 @@
   </nav>
 </header>
 <main id="main">
-<!-- DRAFT (not live): replace PRICE_PLACEHOLDER and GUMROAD_URL_PLACEHOLDER before publishing -->
 <section class="hero hero-sm">
   <div class="nebula" aria-hidden="true"><i></i><i></i><i></i><i></i></div><canvas id="starfield" aria-hidden="true"></canvas>
   <div class="container">
@@ -38,14 +38,14 @@
     <div class="pd-hero">
       <div>
         <div class="card-tags"><span class="tag">Effect · Mixing / Mastering</span><span class="tag">Win VST3/Standalone · Mac VST3/AU/Standalone</span><span class="tag">Windows and Mac</span></div>
-        <h1>Folix <span class="grad-text">Reference</span></h1>
-        <p class="lead">Master-bus A/B referencing. Put your mix next to the records you love, flip between them without a click, and hear the honest difference.</p>
-        <div class="price-row"><span class="price">PRICE_PLACEHOLDER</span><span style="color:var(--ink-mute);font-size:.9rem">full version · Windows + Mac</span></div>
+        <h1>Stop looking at your mix.<br><span class="grad-text">Start listening.</span></h1>
+        <p class="lead">Folix Reference puts your mix next to the records you love on your master bus. Flip between them with one key, at their true level, and hide every meter when you want your ears to decide.</p>
+        <div class="price-row"><span class="price">$29.99</span><span style="color:var(--ink-mute);font-size:.9rem">full version · no demo · Windows + Mac</span></div>
         <div class="hero-ctas" style="margin-top:0">
-          <a class="btn" href="GUMROAD_URL_PLACEHOLDER" target="_blank" rel="noopener">Buy Folix Reference · PRICE_PLACEHOLDER</a>
+          <a class="btn" href="GUMROAD_URL_PLACEHOLDER" target="_blank" rel="noopener">Buy Folix Reference · $29.99</a>
           <a class="btn btn-ghost" href="#watch">Watch the video</a>
         </div>
-        <p class="demo-note">Instant download after checkout: Windows (setup + zip) and Mac (universal zip). <a href="eula.html#refunds">14-day refunds</a></p>
+        <p class="demo-note">Instant download after checkout. One purchase, both platforms. <a href="eula.html#refunds">14-day refunds</a></p>
       </div>
       <figure class="ui-shot glass">
         <img src="assets/img/reference-ui.png" alt="Folix Reference 1.6 plugin interface: reference list, waveform with loop region, MIX and REF buttons, REF GAIN, monitor modes, LUFS loudness panel and spectrum with tonal balance" width="2000" height="1267" loading="eager" decoding="async">
@@ -57,42 +57,95 @@
 
 <section class="section ad-video-section" id="watch" aria-label="Folix Reference video">
   <div class="container">
-    <figure class="ad-video ad-video-wide">
-      <video controls playsinline preload="metadata" poster="assets/img/reference-video-poster.jpg" src="assets/video/reference-explainer.mp4" width="1920" height="1080" aria-label="Watch: Folix Reference explained">Folix Reference video. <a href="assets/video/reference-explainer.mp4">Download it</a>.</video>
-      <figcaption>Watch: Folix Reference explained</figcaption>
-    </figure>
+    <figure class="ad-video ad-video-wide"><video controls playsinline preload="none" poster="assets/img/reference-video-poster.jpg" src="assets/video/reference-explainer.mp4" width="1280" height="720" aria-label="Watch: Folix Reference explained in 71 seconds">Watch: Folix Reference explained in 71 seconds. <a href="assets/video/reference-explainer.mp4">Download it</a>.</video><figcaption>Watch: Folix Reference explained in 71 seconds</figcaption></figure>
   </div>
 </section>
 
-<section class="section" style="padding-top:40px">
+<section class="section" style="padding-top:30px">
   <div class="container two-col">
     <div class="reveal">
-      <span class="eyebrow">Overview</span>
-      <h2 style="margin-top:14px">What it does</h2>
-      <p>Folix Reference sits in the last slot of your master bus. Load up to ten reference tracks, then flip between your mix and any of them with one click or the T key. The switch is a 15&nbsp;ms crossfade that is never louder than either side, so you compare tone, not clicks.</p>
-      <p>There is no automatic loudness matching. The reference plays at its real level, so you hear how your master really stacks up; trim it with REF GAIN if you want. Side-by-side LUFS (momentary, short-term, integrated, ITU-R BS.1770-4) with true peak, a REF&nbsp;&minus;&nbsp;MIX difference, a spectrum overlay and a 6-band tonal balance strip show what your ears are telling you. When the numbers start to take over, Zen mode hides every meter behind a still night sky so you just listen.</p>
-      <p>In MIX your master passes through bit-for-bit untouched, with zero latency.</p>
+      <span class="eyebrow">The problem</span>
+      <h2 style="margin-top:14px">Your eyes are lying to you</h2>
+      <p>Hours into a mix, the analyzer, the loudness number and the waveform start making your decisions. A bright spectrum looks right. A hot meter looks loud. A mix can look finished and still sound small next to a record you actually love.</p>
+      <p>And when you do try to compare, the usual way is to drag a reference onto a track and mute and unmute things in the DAW. The switch clicks, the levels jump, the reference gets quieter or louder than you expect, and your ears forget what they just heard before you finish the move.</p>
     </div>
+    <div class="reveal">
+      <span class="eyebrow">The fix</span>
+      <h2 style="margin-top:14px">One plugin, one key</h2>
+      <p>Folix Reference sits in the last slot of your master bus. Load up to ten reference tracks and flip between your mix and any of them in a 15&nbsp;ms click-free crossfade, with the T key. The reference plays at its real level, so you hear the honest difference, and you can make the numbers disappear entirely.</p>
+      <p>Your mix is passed through bit-for-bit untouched, with zero latency. It is a reference, not an effect.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section ref-listen" id="listen" style="padding-top:20px">
+  <div class="container">
+    <div class="ref-panel reveal">
+      <span class="eyebrow">Zen mode</span>
+      <h2 style="margin-top:14px">Stop looking at the mix. Start listening to it.</h2>
+      <div class="ref-listen-grid">
+        <div>
+          <p class="lead" style="margin-top:0">Click ZEN (or press Z) and every meter, spectrum and number fades out behind a calm, completely still night-sky scene. Nothing moves and nothing flashes, so your eyes settle and your ears take over.</p>
+          <ul class="ref-ticks">
+            <li><b>Nothing to look at.</b> No LUFS, no true peak, no spectrum, no waveform. Just MIX and REF.</li>
+            <li><b>Instant A/B.</b> Press T and flip mix and reference in 15&nbsp;ms, no clicks, never louder than either side.</li>
+            <li><b>True level.</b> No automatic loudness matching, so a reference that is louder than your mix sounds louder. That is the gap you came to hear.</li>
+            <li><b>12 still scenes.</b> Andromeda, Starry Sky, Pinwheel, Edge-on, Milky Way, Orion, Carina, Cluster, Big Dipper, Cassiopeia, Scorpius and Cygnus. Your pick is saved with the project.</li>
+            <li><b>Cheap to run.</b> Each scene is drawn once. Nothing repaints while you listen, and the audio thread is untouched.</li>
+          </ul>
+          <p>When you want the numbers back, leave Zen with Z or Esc. The meters are there when you need them, and out of the way when you do not.</p>
+        </div>
+        <figure class="ref-fig" style="margin:0">
+          <img src="assets/img/reference-zen.png" alt="Folix Reference Zen mode: a still Andromeda galaxy over a pine ridge, with only the MIX and REF switch visible" width="1200" height="760" loading="lazy" decoding="async">
+          <figcaption>Zen mode: meters hidden, just listen</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how" style="padding-top:20px">
+  <div class="container">
+    <span class="eyebrow">How it works</span>
+    <h2 style="margin-top:14px">Three steps</h2>
+    <ol class="ref-steps">
+      <li class="reveal"><b>1. Put it last.</b><span>Load Folix Reference on your master bus, in the last slot, after your limiter.</span></li>
+      <li class="reveal"><b>2. Drop in references.</b><span>Drag up to ten tracks onto it, WAV, AIFF, FLAC, MP3 or OGG. Press 1 to 0 to pick one. Drag on the waveform to loop the drop.</span></li>
+      <li class="reveal"><b>3. Press T, then go Zen.</b><span>Flip mix and reference by ear. When the numbers start to pull you in, hit Z and just listen.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="features" style="padding-top:20px">
+  <div class="container two-col">
     <div class="reveal">
       <span class="eyebrow">Features</span>
-      <h2 style="margin-top:14px">Key features</h2>
+      <h2 style="margin-top:14px">Everything you need to reference a mix</h2>
       <ul class="feature-list">
-        <li class="glass">Up to 10 references: WAV, AIFF, FLAC, MP3, OGG at any sample rate (high-quality 64-bit resampling, done once in the background)</li><li class="glass">15 ms click-free A/B (5–50 ms adjustable), keys 1–0 to pick a reference, T to switch</li><li class="glass">No auto loudness matching: references play at their true level, manual REF GAIN trim</li><li class="glass">Loop regions: drag on the waveform; host sync, follow host position or free run</li><li class="glass">MONITOR modes: Stereo, Mono, Side, Left, Right on mix or reference</li><li class="glass">LUFS momentary / short-term / integrated + 4x true peak for mix and ref, REF&nbsp;&minus;&nbsp;MIX difference, correlation</li><li class="glass">Spectrum overlay and 6-band tonal balance strip (level-independent)</li><li class="glass">Zen mode: 12 still galaxy and constellation scenes, meters hidden</li>
+        <li class="glass">10 reference slots: WAV, AIFF, FLAC, MP3, OGG at any sample rate, converted once in the background by a 64-bit resampler</li><li class="glass">15 ms click-free A/B (adjustable 5 to 50 ms), automatable, T key to switch</li><li class="glass">No auto loudness matching: references play at true level, with a manual REF GAIN trim (double-click resets to 0 dB)</li><li class="glass">Loop regions: drag on the waveform, double-click to clear. Host sync, follow host position, or free run</li><li class="glass">MONITOR modes: Stereo, Mono, Side, Left and Right, on your mix or the reference</li><li class="glass">LUFS momentary, short-term and integrated (ITU-R BS.1770-4, EBU R128 gating) with 4x oversampled true peak, for mix and reference side by side, plus the REF &minus; MIX difference</li><li class="glass">Spectrum overlay and a 6-band tonal balance strip that shows where your mix has more or less energy than the reference, independent of level</li><li class="glass">Full-song LUFS and true peak shown for every file in the list, and correlation for mix and reference</li>
       </ul>
+    </div>
+    <div class="reveal">
+      <figure class="ui-shot glass" style="margin:0 0 24px">
+        <img src="assets/img/reference-detail.png" alt="Folix Reference with a reference playing in MONO: loudness panel with LUFS and true peak for mix and reference, spectrum and tonal balance strip" width="1200" height="760" loading="lazy" decoding="async">
+        <figcaption>REF playing in mono: loudness, spectrum and tonal balance vs your mix</figcaption>
+      </figure>
+      <span class="eyebrow">Who it is for</span>
+      <h2 style="margin-top:14px;font-size:1.6rem">Made for people who mix their own music</h2>
+      <p>Bedroom producers, beatmakers and electronic artists who finish tracks in a DAW and want to know how they really sit next to the records they admire. Mixing and mastering engineers who want a clean, honest reference switch on the master. Anyone who has ever trusted a meter and regretted it.</p>
     </div>
   </div>
 </section>
 
-<section class="section" style="padding-top:10px">
-  <div class="container two-col">
-    <figure class="ui-shot glass reveal" style="margin:0">
-      <img src="assets/img/reference-detail.png" alt="Folix Reference with a reference playing in MONO: loudness panel with LUFS and true peak for mix and reference, spectrum and tonal balance strip" width="1200" height="760" loading="lazy" decoding="async">
-      <figcaption>REF playing in mono: loudness, spectrum and tonal balance vs your mix</figcaption>
-    </figure>
-    <figure class="ui-shot glass reveal" style="margin:0">
-      <img src="assets/img/reference-zen.png" alt="Folix Reference Zen mode: a still Andromeda galaxy over a pine ridge, with only the MIX and REF switch visible" width="1200" height="760" loading="lazy" decoding="async">
-      <figcaption>Zen mode: meters hidden, just listen</figcaption>
-    </figure>
+<section class="section ad-video-section" id="ads" style="padding-top:10px" aria-label="Short videos">
+  <div class="container">
+    <span class="eyebrow">More videos</span>
+    <h2 style="margin-top:14px">Short ones</h2>
+    <div class="ref-vids">
+      <figure class="ad-video "><video controls playsinline preload="none" poster="assets/img/reference-cartoon-3am-poster.jpg" src="assets/video/reference-cartoon-3am.mp4" width="720" height="1280" aria-label="3 AM: the mix sounds huge, until you A/B it">3 AM: the mix sounds huge, until you A/B it. <a href="assets/video/reference-cartoon-3am.mp4">Download it</a>.</video><figcaption>3 AM: the mix sounds huge, until you A/B it</figcaption></figure>
+      <figure class="ad-video "><video controls playsinline preload="none" poster="assets/img/reference-cartoon-eyes-poster.jpg" src="assets/video/reference-cartoon-eyes.mp4" width="720" height="1280" aria-label="Your eyes are lying to you">Your eyes are lying to you. <a href="assets/video/reference-cartoon-eyes.mp4">Download it</a>.</video><figcaption>Your eyes are lying to you</figcaption></figure>
+      <figure class="ad-video "><video controls playsinline preload="none" poster="assets/img/reference-tiktok-poster.jpg" src="assets/video/reference-tiktok.mp4" width="720" height="1280" aria-label="Folix Reference in 33 seconds">Folix Reference in 33 seconds. <a href="assets/video/reference-tiktok.mp4">Download it</a>.</video><figcaption>Folix Reference in 33 seconds</figcaption></figure>
+    </div>
   </div>
 </section>
 
@@ -102,19 +155,19 @@
       <span class="eyebrow">Tech specs</span>
       <h2 style="margin-top:14px">Specifications</h2>
       <table class="spec-table">
-        <tr><th scope="row">Version</th><td>1.6.0</td></tr><tr><th scope="row">Formats</th><td>Windows: VST3 and Standalone · Mac: VST3, AU and Standalone</td></tr><tr><th scope="row">Windows</th><td>Windows 10/11 (64-bit), any VST3 host (FL Studio, Ableton Live, Reaper, Studio One, Cubase, Bitwig)</td></tr><tr><th scope="row">Mac</th><td>macOS 10.13 or later, Universal (Apple Silicon + Intel). VST3 or AU host (Logic Pro, Ableton Live, FL Studio, Reaper, Bitwig)</td></tr><tr><th scope="row">Processing</th><td>64-bit, zero latency, MIX path bit-exact</td></tr><tr><th scope="row">Installs as</th><td>Folix Reference.vst3 / Folix Reference.component</td></tr><tr><th scope="row">Licence</th><td>Full version, no demo mute, no key to enter</td></tr>
+        <tr><th scope="row">Version</th><td>1.6.0</td></tr><tr><th scope="row">Formats</th><td>Windows: VST3 and Standalone · Mac: VST3, AU and Standalone</td></tr><tr><th scope="row">Windows</th><td>Windows 10/11 (64-bit), any VST3 host (FL Studio, Ableton Live, Reaper, Studio One, Cubase, Bitwig)</td></tr><tr><th scope="row">Mac</th><td>macOS 10.13 or later, Universal (Apple Silicon and Intel). VST3 or AU host (Logic Pro, Ableton Live, FL Studio, Reaper, Bitwig)</td></tr><tr><th scope="row">Processing</th><td>64-bit, zero latency, MIX path bit-exact</td></tr><tr><th scope="row">Installs as</th><td>Folix Reference.vst3 / Folix Reference.component</td></tr><tr><th scope="row">Licence</th><td>Full version, no demo mute, no key to enter</td></tr>
       </table>
     </div>
     <div class="reveal" id="buy">
       <div class="cta-panel glass" style="text-align:left;padding:44px">
         <span class="eyebrow">Full version</span>
-        <h2 style="margin-top:14px;font-size:1.7rem">Get Folix Reference</h2>
+        <h2 style="margin-top:14px;font-size:1.7rem">Get Folix Reference · $29.99</h2>
         <p style="margin:0 0 24px">One purchase, both platforms. After checkout on Gumroad you download:</p>
-        <ul style="margin:0 0 24px;padding-left:20px;color:var(--ink-soft,inherit)">
-          <li><b>Windows:</b> FolixAudio-Reference-1.6.0-Setup.exe or FolixAudio-Reference-1.6.0-Windows.zip</li>
+        <ul style="margin:0 0 24px;padding-left:20px">
+          <li><b>Windows:</b> FolixAudio-Reference-1.6.0-Setup.exe, or FolixAudio-Reference-1.6.0-Windows.zip</li>
           <li><b>Mac:</b> FolixAudio-Reference-1.6.0-mac-universal.zip</li>
         </ul>
-        <a class="btn" href="GUMROAD_URL_PLACEHOLDER" target="_blank" rel="noopener">Buy Folix Reference · PRICE_PLACEHOLDER</a>
+        <a class="btn" href="GUMROAD_URL_PLACEHOLDER" target="_blank" rel="noopener">Buy Folix Reference · $29.99</a>
         <p class="demo-note" style="margin-top:16px"><a href="eula.html#refunds">14-day refunds</a></p>
       </div>
     </div>
@@ -128,7 +181,7 @@
       <h2 style="margin-top:14px">Windows</h2>
       <p>Run <b>FolixAudio-Reference-1.6.0-Setup.exe</b> and follow the steps, or copy <b>Folix Reference.vst3</b> from the zip into <code>C:\Program Files\Common Files\VST3</code>. Rescan plugins in your DAW (FL Studio: Options &gt; Manage plugins &gt; Find more plugins) and load Folix Reference on the master, last slot. If SmartScreen appears, click More info &gt; Run anyway.</p>
       <h2 style="margin-top:28px">Mac</h2>
-      <p>Copy <b>Folix Reference.vst3</b> to <code>~/Library/Audio/Plug-Ins/VST3/</code> and <b>Folix Reference.component</b> to <code>~/Library/Audio/Plug-Ins/Components/</code>, then rescan. If macOS blocks it the first time, right-click the app and choose Open (on macOS 15+: System Settings &gt; Privacy &amp; Security &gt; Open Anyway), or run the one-line Terminal command in MAC-INSTALL.txt:</p>
+      <p>Copy <b>Folix Reference.vst3</b> to <code>~/Library/Audio/Plug-Ins/VST3/</code> and <b>Folix Reference.component</b> to <code>~/Library/Audio/Plug-Ins/Components/</code>, then rescan. If macOS blocks it the first time, right-click the app and choose Open (on macOS 15 or later: System Settings &gt; Privacy &amp; Security &gt; Open Anyway), or run this in Terminal:</p>
       <p><code>xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/"Folix Reference.vst3" ~/Library/Audio/Plug-Ins/Components/"Folix Reference.component"</code></p>
       <p>More help: <a href="install.html">installation guide</a>.</p>
     </div>
@@ -141,6 +194,22 @@
       <p style="margin-top:20px">Email <a href="mailto:folixaudio@gmail.com">folixaudio@gmail.com</a>. We reply within 1-2 business days.</p>
       <p>Purchases can be refunded within 14 days. See the <a href="eula.html#refunds">refund policy</a>.</p>
     </div>
+  </div>
+</section>
+
+<section class="section" id="faq" style="padding-top:20px">
+  <div class="container" style="max-width:860px">
+    <span class="eyebrow">FAQ</span>
+    <h2 style="margin-top:14px">Questions</h2>
+    <details class="ref-faq"><summary>Is there a demo?</summary><p>No. Folix Reference is sold as one full version with no demo mute and no licence key. You have 14 days to ask for a refund if it is not for you.</p></details><details class="ref-faq"><summary>Does it change the loudness of my reference?</summary><p>No. There is no automatic loudness matching anywhere. The reference plays at exactly the level stored in its file, and the only change is the manual REF GAIN trim (default 0 dB). That is the point: you hear how your master really stacks up. Use REF GAIN yourself if you want to compare at equal loudness.</p></details><details class="ref-faq"><summary>Does it colour my mix?</summary><p>No. In MIX with the Stereo monitor your master passes through bit-for-bit untouched. Processing is 64-bit with zero latency, and there is no dither, limiter, clipper or saturator.</p></details><details class="ref-faq"><summary>Where do I put it?</summary><p>On your master bus, in the last slot, after your limiter or maximizer. It is a monitoring tool, so remove it (or leave it on MIX) before you render.</p></details><details class="ref-faq"><summary>Which file types and sample rates can I load?</summary><p>WAV, AIFF, FLAC, MP3 and OGG at any sample rate. Files are converted once, in the background, with a 64-bit sinc resampler, never in real time. A file that already matches your session rate is played sample-exact.</p></details><details class="ref-faq"><summary>What is Zen mode?</summary><p>One click (or the Z key) hides every meter, spectrum and number behind a still night-sky scene. Nothing moves, nothing flashes. You can still A/B with T. There are 12 scenes (galaxies and constellations). Zen mode is visual only and adds no sound.</p></details><details class="ref-faq"><summary>Which DAWs does it work in?</summary><p>Any host that loads VST3 on Windows (FL Studio, Ableton Live, Reaper, Studio One, Cubase, Bitwig) and VST3 or AU on Mac (Logic Pro, Ableton Live, FL Studio, Reaper, Bitwig). A standalone app is included for quick listening.</p></details><details class="ref-faq"><summary>Is it signed or notarized?</summary><p>Not yet. Windows may show a SmartScreen prompt (More info, then Run anyway), and macOS may ask you to confirm the first time (the install notes show the steps). The plugin itself is the same either way.</p></details><details class="ref-faq"><summary>What do I download?</summary><p>After checkout you get the Windows setup (FolixAudio-Reference-1.6.0-Setup.exe), a Windows zip with the VST3 and standalone, and a universal Mac zip with VST3, AU and the app. One purchase covers both platforms.</p></details><details class="ref-faq"><summary>What about refunds and help?</summary><p>Purchases can be refunded within 14 days (see the <a href="eula.html#refunds">refund policy</a>). Email <a href="mailto:folixaudio@gmail.com">folixaudio@gmail.com</a>. We reply within 1-2 business days.</p></details>
+  </div>
+</section>
+
+<section class="section" style="padding-top:10px">
+  <div class="container" style="text-align:center">
+    <h2>Trust your ears.</h2>
+    <p style="margin:12px auto 24px;max-width:520px">Folix Reference, $29.99. Windows and Mac, full version, 14-day refunds.</p>
+    <a class="btn" href="GUMROAD_URL_PLACEHOLDER" target="_blank" rel="noopener">Buy Folix Reference · $29.99</a>
   </div>
 </section>
 
